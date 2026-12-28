@@ -1,0 +1,31 @@
+po_number,po_date,supplier_id,supplier_name,item_id,item_name,order_qty,unit_price,po_amount,po_status
+PO-1001,2026-12-08,1,Apex Steel Ltd,101,MS Sheet 2mm,200,68,13600,Approved
+PO-1002,2026-12-19,1,Apex Steel Ltd,105,Ball Bearing 6205,50,210,10500,Approved
+PO-1003,2026-12-08,1,Apex Steel Ltd,101,MS Sheet 2mm,100,68,6800,Approved
+PO-1004,2026-12-14,5,Zenith Bearings,102,PP Granules,1000,92,92000,Approved
+PO-1005,2026-12-01,4,Sri Packaging Co,105,Ball Bearing 6205,200,210,42000,Approved
+PO-1006,2026-12-05,4,Sri Packaging Co,103,Copper Cable 4sqmm,200,145,29000,Approved
+PO-1007,2026-12-04,1,Apex Steel Ltd,101,MS Sheet 2mm,500,68,34000,Pending Approval
+PO-1008,2026-12-15,5,Zenith Bearings,103,Copper Cable 4sqmm,50,145,7250,Approved
+PO-1009,2026-12-18,1,Apex Steel Ltd,104,Carton Box Large,50,38,1900,Approved
+PO-1010,2026-12-02,5,Zenith Bearings,102,PP Granules,50,92,4600,Approved
+PO-1011,2026-12-04,3,Kaveri Electricals,101,MS Sheet 2mm,100,68,6800,Approved
+PO-1012,2026-12-12,4,Sri Packaging Co,103,Copper Cable 4sqmm,100,145,14500,Approved
+PO-1013,2026-12-20,2,Nova Polymers,103,Copper Cable 4sqmm,50,145,7250,Approved
+PO-1014,2026-12-13,2,Nova Polymers,102,PP Granules,500,92,46000,Pending Approval
+PO-1015,2026-12-08,2,Nova Polymers,103,Copper Cable 4sqmm,50,145,7250,Approved
+PO-1016,2026-12-03,3,Kaveri Electricals,104,Carton Box Large,200,38,7600,Approved
+PO-1017,2026-12-16,5,Zenith Bearings,103,Copper Cable 4sqmm,100,145,14500,Approved
+PO-1018,2026-12-08,2,Nova Polymers,103,Copper Cable 4sqmm,100,145,14500,Approved
+PO-1019,2026-12-19,3,Kaveri Electricals,105,Ball Bearing 6205,500,210,105000,Approved
+PO-1020,2026-12-16,2,Nova Polymers,102,PP Granules,1000,92,92000,Approved
+PO-1021,2026-12-05,1,Apex Steel Ltd,101,MS Sheet 2mm,50,68,3400,Pending Approval
+PO-1022,2026-12-13,5,Zenith Bearings,101,MS Sheet 2mm,500,68,34000,Approved
+PO-1023,2026-12-01,5,Zenith Bearings,103,Copper Cable 4sqmm,1000,145,145000,Approved
+PO-1024,2026-12-10,3,Kaveri Electricals,103,Copper Cable 4sqmm,50,145,7250,Approved
+PO-1025,2026-12-09,2,Nova Polymers,104,Carton Box Large,50,38,1900,Approved
+PO-1026,2026-12-10,2,Nova Polymers,105,Ball Bearing 6205,50,210,10500,Approved
+PO-1027,2026-12-18,2,Nova Polymers,103,Copper Cable 4sqmm,100,145,14500,Approved
+PO-1028,2026-12-01,5,Zenith Bearings,103,Copper Cable 4sqmm,500,145,72500,Pending Approval
+PO-1029,2026-12-02,3,Kaveri Electricals,103,Copper Cable 4sqmm,100,145,14500,Approved
+PO-1030,2026-12-03,1,Apex Steel Ltd,101,MS Sheet 2mm,500,68,34000,Approved
