@@ -1,5 +1,4 @@
 # ERP Purchase-to-Pay Business Analysis Dashboard
-## Overview
 End-to-end Business Analysis project mapping the ERP **Purchase-to-Pay (P2P)** process, with AI-assisted functional specification, SQL validation, acceptance testing, and a Power BI dashboard.
 
 **Process:** Purchase Requisition → Purchase Order → Approval → Goods Receipt (GRN) → Invoice → Three-Way Match → Payment
